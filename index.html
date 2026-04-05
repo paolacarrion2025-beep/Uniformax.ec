@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uniformax | Elegancia y Exclusividad en Uniformes</title>
+    <!-- Use elegant fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,600;1,600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo-link">
+                <span class="logo-text">Uniformax</span>
+            </a>
+            <nav class="nav-links">
+                <a href="#inicio">Inicio</a>
+                <a href="#coleccion">Colección</a>
+                <a href="#quienes-somos">Quiénes somos?</a>
+                <a href="#contacto">Contacto</a>
+            </nav>
+            <div class="cart-icon" id="cart-toggle">
+                <i class="fas fa-shopping-bag"></i>
+                <span class="cart-count">0</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <span class="exclusive-badge">Exclusivo de Ecuador</span>
+            <h1>La Distinción en<br>Cada Costura</h1>
+            <p>Uniformes de diseño sofisticado y acabados de alta calidad que reflejan el profesionalismo y la elegancia
+                de tu equipo.</p>
+            <a href="#coleccion" class="btn-primary">Explorar Colección</a>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="coleccion" class="collection">
+        <div class="container">
+            <div class="section-title">
+                <h2>Colección Esencial</h2>
+                <div class="divider"></div>
+            </div>
+
+            <!-- Category Filters -->
+            <div class="category-filters" id="category-filters">
+                <button class="filter-btn active" data-filter="all">Todas</button>
+                <button class="filter-btn" data-filter="industrial">Línea Industrial y Seguridad</button>
+                <button class="filter-btn" data-filter="corporativa">Línea Corporativa</button>
+                <button class="filter-btn" data-filter="servicios">Servicios y Hotelería</button>
+                <button class="filter-btn" data-filter="medica">Línea Médica</button>
+                <button class="filter-btn" data-filter="climatica">Protección Climática</button>
+            </div>
+
+            <div class="product-grid" id="product-list">
+                <!-- Products will be dynamically generated here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container features-container">
+            <div class="feature-box">
+                <i class="fas fa-gem"></i>
+                <h3>Calidad Premium</h3>
+                <p>Telas seleccionadas por su durabilidad y diseños modernos.</p>
+            </div>
+            <div class="feature-box">
+                <i class="fas fa-palette"></i>
+                <h3>Diseño Personalizado</h3>
+                <p>Colores y estilos que transmiten pulcritud y modernidad.</p>
+            </div>
+            <div class="feature-box">
+                <i class="fas fa-map-marker-alt"></i>
+                <h3>Exclusivo Nacional</h3>
+                <p>Diseño y confección orgullosamente de Ecuador.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section (Quiénes Somos) -->
+    <section id="quienes-somos" class="about">
+        <div class="container">
+            <div class="section-title">
+                <h2>Quiénes Somos</h2>
+                <div class="divider"></div>
+                <span class="logo-text" style="display:block; margin-top:1.5rem; font-size: 2.5rem;">Uniformax</span>
+            </div>
+            <div class="about-content">
+                <div class="about-slogan">
+                    <h3>"Resistencia que trabaja contigo."</h3>
+                </div>
+                <div class="about-description">
+                    <p><strong>Uniformax</strong> Empresa dedicada a la fabricación y comercialización de uniformes
+                        profesionales y de trabajo. Ofrecemos una amplia variedad de prendas diseñadas para diferentes
+                        áreas laborales como cocina, empresas, estudiantes universitarios y personal de servicio. Nos
+                        caracterizamos por elaborar uniformes resistentes, cómodos y funcionales, pensados para
+                        acompañar a los trabajadores en sus actividades diarias con calidad, durabilidad y estilo.</p>
+                </div>
+                <div class="about-grid">
+                    <div class="about-card">
+                        <h4>Nuestra Misión</h4>
+                        <p>En Uniformax, entendemos que un uniforme es mucho más que una prenda: es la herramienta que
+                            te acompaña en cada desafío. Nuestra misión es fabricar uniformes diseñados para la acción
+                            real, priorizando la durabilidad extrema y la practicidad absoluta. Nos dedicamos a que cada
+                            costura resista el paso del tiempo cada diseño facilite el movimiento, permitiendo que las
+                            empresas y sus trabajadores se enfoquen en lo que mejor saben hacer, con la confianza de
+                            llevar puesta la máxima calidad.</p>
+                    </div>
+                    <div class="about-card">
+                        <h4>Nuestra Visión</h4>
+                        <p>Ser líderes en el mercado de uniformes laborales, destacándonos por ofrecer productos de
+                            máxima durabilidad, diseño funcional y calidad superior, consolidando a Uniformax como la
+                            primera elección para empresas y profesionales que buscan confianza en cada prenda a nivel
+                            nacional.</p>
+                    </div>
+                </div>
+
+                <div class="values-section">
+                    <h4>Nuestros Valores</h4>
+                    <div class="values-grid">
+                        <div class="value-item">
+                            <i class="fas fa-gem"></i>
+                            <h5>Calidad</h5>
+                            <p>Nos comprometemos a ofrecer uniformes elaborados con materiales resistentes y procesos
+                                que garantizan durabilidad.</p>
+                        </div>
+                        <div class="value-item">
+                            <i class="fas fa-clipboard-check"></i>
+                            <h5>Responsabilidad</h5>
+                            <p>Cumplimos con nuestros clientes, entregando productos confiables que satisfacen sus
+                                necesidades laborales.</p>
+                        </div>
+                        <div class="value-item">
+                            <i class="fas fa-handshake"></i>
+                            <h5>Compromiso</h5>
+                            <p>Trabajamos con dedicación para que cada uniforme cumpla su función y acompañe a las
+                                personas en su trabajo diario.</p>
+                        </div>
+                        <div class="value-item">
+                            <i class="fas fa-lightbulb"></i>
+                            <h5>Innovación</h5>
+                            <p>Buscamos mejorar constantemente nuestros diseños y materiales para brindar mayor
+                                comodidad y funcionalidad.</p>
+                        </div>
+                        <div class="value-item">
+                            <i class="fas fa-users"></i>
+                            <h5>Trabajo en equipo</h5>
+                            <p>Valoramos la colaboración entre nuestro equipo y nuestros clientes para lograr mejores
+                                resultados.</p>
+                        </div>
+                        <div class="value-item">
+                            <i class="fas fa-shield-alt"></i>
+                            <h5>Confianza</h5>
+                            <p>Construimos relaciones duraderas con clientes basadas en honestidad y cumplimiento.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contacto">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <span class="logo-text footer-logo-text">Uniformax</span>
+                <p>Eleva la imagen de tu organización con nuestra colección exclusiva de uniformes.</p>
+                <p style="margin-top: 10px; font-weight: 500;">Servicio de Bordado, Sublimado y DTF.</p>
+                <p style="margin-top: 10px; font-weight: 600; color: var(--gold);">¡Descuentos especiales en compras al
+                    por mayor!</p>
+            </div>
+            <div class="footer-links">
+                <h3>Contacto Directo</h3>
+                <ul>
+                    <li><i class="fab fa-whatsapp"></i> +593 96 027 3000</li>
+                    <li><i class="fas fa-envelope"></i> uniformax1ec@gmail.com</li>
+                    <li><i class="fas fa-location-dot"></i> Envíos a todo el Ecuador</li>
+                </ul>
+                <h3 style="margin-top: 2.5rem;">Síguenos</h3>
+                <div class="social-icons">
+                    <a href="https://www.instagram.com/uniformax.ec?igsh=M3N3eTFtcXk1aXph" target="_blank"
+                        rel="noopener noreferrer" title="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.facebook.com/profile.php?id=61574402581973" target="_blank"
+                        rel="noopener noreferrer" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Uniformax. Tienda Exclusiva en Ecuador. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <div class="whatsapp-container">
+        <div class="whatsapp-text">
+            <span>¿No encuentras lo que buscas? Nosotros lo confeccionamos.</span>
+            <strong>¡Solicita tu cotización aquí!</strong>
+        </div>
+        <a href="https://wa.me/593960273000?text=Hola%20Uniformax,%20quise%20contactarme%20para%20una%20cotizaci%C3%B3n."
+            class="whatsapp-float" target="_blank" rel="noopener noreferrer">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <!-- Shopping Cart Overlay -->
+    <div class="cart-overlay" id="cart-overlay"></div>
+    <div class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h2>Tu Selección <i class="fas fa-shopping-bag"></i></h2>
+            <button class="close-cart" id="close-cart"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <!-- Cart items will be injected here -->
+            <div class="empty-cart-message">Tu carrito está vacío.</div>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total" style="display:none;">
+                <span>Total estimado:</span>
+                <span id="cart-total-price">$0.00</span>
+            </div>
+            <div
+                style="background-color: var(--bg-secondary); padding: 10px; border-radius: 4px; margin-bottom: 15px; text-align: center; border: 1px dashed var(--gold);">
+                <p style="font-size: 0.85rem; color: var(--text-main); font-weight: 500; margin:0;">¿No encuentras lo
+                    que buscas? Lo confeccionamos por ti, <strong>¡realiza tu pedido!</strong></p>
+            </div>
+            <p class="cart-note">* Confirmaremos disponibilidad por WhatsApp al finalizar.</p>
+            <button class="btn-checkout" id="checkout-btn">Finalizar Pedido via WhatsApp <i
+                    class="fab fa-whatsapp"></i></button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
